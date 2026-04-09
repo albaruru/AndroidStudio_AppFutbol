@@ -18,20 +18,23 @@
         tools:layout_editor_absoluteY="0dp">
 
         <ImageView
+            android:id="@+id/iv_equipo_img"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1.50"
             android:src="@drawable/logo_transparent_black" />
 
         <TextView
+            android:id="@+id/tv_equipo_nombre"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="2.75"
             android:gravity="center"
-            android:text="Nombre del equipo"
+            android:text="@string/recy_equipos_titulo"
             style="@style/TextBaseNegrita"/>
 
         <ImageView
+            android:id="@+id/iv_fav"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="0.75"

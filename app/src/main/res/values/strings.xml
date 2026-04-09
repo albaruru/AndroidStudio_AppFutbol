@@ -21,11 +21,13 @@
 
     <!-- fragment_principal / recycle_liga-->
     <string name="fr_principal_titulo">LIGAS DE FÚTBOL</string>
-    <string name="fr_recycler_titulo">Ligas de fútbol</string>
+    <string name="recy_liga_titulo">Ligas de fútbol</string>
 
     <!-- fragment_liga -->
     <string name="fr_liga_titulo">EQUIPOS DE LA LIGA</string>
 
+    <!-- recycler_equipos -->
+    <string name="recy_equipos_titulo">Nombre del equipo</string>
 
 
 
