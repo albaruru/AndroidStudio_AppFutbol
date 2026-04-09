@@ -1,0 +1,12 @@
+package com.example.evaluable_3.model
+
+data class teams (
+    val idTeam: String? =null,
+    val strTeam: String? =null,
+    val strBadge: String? =null,
+    val idLeague: String? =null,
+)
+
+{
+
+}

@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">IronLeague</string>
+    <string name="btn_volver">VOLVER</string>
+    <string name="btn_guardar">GUARDAR</string>
+
+    <!-- fragment_inicio -->
+    <string name="fr_inicio_titulo">INICIO DE SESIÓN</string>
+
+    <!-- fragment_registro -->
+    <string name="fr_registro_titulo">REGISTRO USUARIO</string>
+    <string name="fr_registro_nombre">Nombre</string>
+    <string name="fr_registro_apellido">Apellido</string>
+    <string name="fr_registro_fecha">Fecha de nacimiento</string>
+    <string name="fr_registro_correo">Correo</string>
+    <string name="fr_registro_teléfono">Teléfono</string>
+    <string name="fr_registro_pass">Contraseña</string>
+
+    <!-- fragment_principal / recycle_liga-->
+    <string name="fr_principal_titulo">Ligas de fútbol</string>
+    <string name="fr_recycler_titulo">Ligas de fútbol</string>
+
+    <!-- fragment_liga -->
+    <string name="fr_liga_titulo">Equipos de la liga</string>
+
+
+
+
+
+</resources>
