@@ -5,6 +5,7 @@ data class teams (
     val strTeam: String? =null,
     val strBadge: String? =null,
     val idLeague: String? =null,
+    var esFavorito: Boolean = false
 )
 
 {

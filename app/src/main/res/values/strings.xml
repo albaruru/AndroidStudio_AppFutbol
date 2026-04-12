@@ -29,7 +29,8 @@
     <!-- recycler_equipos -->
     <string name="recy_equipos_titulo">Nombre del equipo</string>
 
-
+    <!-- fragment_favorito -->
+    <string name="fr_favorito_titulo">EQUIPOS FAVORITOS</string>
 
 
 </resources>
