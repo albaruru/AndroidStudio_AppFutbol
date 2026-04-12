@@ -12,13 +12,14 @@
 
     <ImageView
         android:id="@+id/iv_equipo_img"
-        android:layout_width="265dp"
-        android:layout_height="186dp"
+        android:layout_width="251dp"
+        android:layout_height="181dp"
+        android:layout_marginTop="8dp"
         android:src="@drawable/logo_transparent_black"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.666"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:ignore="MissingConstraints" />
+        app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
         android:id="@+id/tv_equipo_nombre"

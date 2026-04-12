@@ -57,7 +57,8 @@ class LigasFragment : Fragment() {
 
         // Nos conectamos a Firebase y pedimos los datos de "leagues"
         // getReference("leagues") apunta al nodo "leagues" de tu base de datos
-        FirebaseDatabase.getInstance().getReference("leagues")
+        FirebaseDatabase.getInstance("https://evaluable03pmdm-default-rtdb.europe-west1.firebasedatabase.app")
+            .getReference("leagues")
             .get() // pedimos los datos una sola vez
             .addOnCompleteListener { task ->
                 if (task.isSuccessful) {

@@ -80,7 +80,7 @@ class EquiposFragment : Fragment() {
                     // Ahora pedimos los equipos de esta liga a Firebase
                     // orderByChild("idLeague") busca por el campo idLeague
                     // equalTo(ligaId) filtra solo los equipos de esta liga
-                    FirebaseDatabase.getInstance()
+                    FirebaseDatabase.getInstance("https://evaluable03pmdm-default-rtdb.europe-west1.firebasedatabase.app")
                         .getReference("teams")
                         .orderByChild("idLeague")
                         .equalTo(ligaId)
