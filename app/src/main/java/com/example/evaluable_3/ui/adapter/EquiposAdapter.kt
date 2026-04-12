@@ -43,9 +43,9 @@ class EquiposAdapter(
 
         // Cambiamos el icono de la estrella según si es favorito o no
         if (equipo.esFavorito) {
-            holder.binding.ivFav.setImageResource(R.drawable.btn_star_transparent)
-        } else {
             holder.binding.ivFav.setImageResource(R.drawable.btn_star)
+        } else {
+            holder.binding.ivFav.setImageResource(R.drawable.btn_star_transparent)
         }
 
         // Cuando el usuario pulsa la estrella ejecutamos onFavClick

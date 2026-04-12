@@ -9,13 +9,11 @@ import com.example.evaluable_3.model.Liga
 class LigasAdapter(
     // Lista de ligas que vamos a mostrar
     private val ligas: List<Liga>,
-    // Función que se ejecuta cuando el usuario pulsa una liga
-    // Recibe la liga pulsada para saber cuál es
+    // Función que se ejecuta cuando el usuario pulsa una liga. -> Recibe la liga pulsada para saber cuál es
     private val onClick: (Liga) -> Unit
 ) : RecyclerView.Adapter<LigasAdapter.LigaViewHolder>() {
 
-    // ViewHolder es el "molde" de cada fila de la lista
-    // Contiene el binding del layout recycler_ligas.xml
+    // ViewHolder es el "molde" de cada fila de la lista -> Contiene el binding del layout recycler_ligas.xml
     inner class LigaViewHolder(val binding: RecyclerLigasBinding) :
         RecyclerView.ViewHolder(binding.root)
 

@@ -106,9 +106,6 @@ class RegistroFragment : Fragment() {
                             Snackbar.LENGTH_SHORT
                         ).show()
 
-                        // Volvemos a la pantalla de login para que inicie sesión
-                        findNavController().navigate(R.id.action_registroFragment_to_loginFragment)
-
                     } else {
                         // Algo ha salido mal (correo ya existe, sin internet, etc.)
                         Snackbar.make(

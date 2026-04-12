@@ -68,18 +68,18 @@ class LoginFragment : Fragment() {
                 // "it" contiene el resultado de la operación
 
                 if (it.isSuccessful) {
-                    // Firebase ha confirmado que el usuario existe y la contraseña es correcta
+
+                    // Navegamos directamente
+                    findNavController().navigate(R.id.action_loginFragment_to_ligasFragment)
+
+                    // Mensaje solo informativo (opcional)
                     Snackbar.make(
-                        binding.root,           // dónde aparece el mensaje
-                        "Login correcto",       // texto del mensaje
-                        Snackbar.LENGTH_SHORT   // cuánto tiempo se muestra
-                    ).setAction("Entrar") {
-                        // El usuario pulsa "Entrar" en el Snackbar y navegamos a ligas
-                        findNavController().navigate(R.id.action_loginFragment_to_ligasFragment)
-                    }.show() // sin .show() el Snackbar no aparece!
+                        binding.root,
+                        "Login correcto",
+                        Snackbar.LENGTH_SHORT
+                    ).show()
 
                 } else {
-                    // Firebase ha dicho que el usuario no existe o la contraseña es incorrecta
                     Snackbar.make(
                         binding.root,
                         "Usuario o contraseña incorrectos",

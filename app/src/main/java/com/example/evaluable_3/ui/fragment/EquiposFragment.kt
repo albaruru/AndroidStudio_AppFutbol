@@ -54,8 +54,8 @@ class EquiposFragment : Fragment() {
         }
 
         // GridLayoutManager muestra los elementos en cuadrícula de 2 columnas
-        binding.rvLigas.layoutManager = GridLayoutManager(requireContext(), 2)
-        binding.rvLigas.adapter = adapter
+        binding.rvEquipos.layoutManager = GridLayoutManager(requireContext(), 2)
+        binding.rvEquipos.adapter = adapter
 
         // Cargamos primero los favoritos del usuario y luego los equipos
         cargarFavoritosYEquipos(ligaId)
@@ -65,7 +65,7 @@ class EquiposFragment : Fragment() {
 
         // Primero pedimos los favoritos del usuario a Firebase
         // La ruta es users → uid del usuario → favorites
-        FirebaseDatabase.getInstance()
+        FirebaseDatabase.getInstance("https://evaluable03pmdm-default-rtdb.europe-west1.firebasedatabase.app")
             .getReference("users/$uid/favorites")
             .get()
             .addOnCompleteListener { favTask ->
@@ -95,9 +95,13 @@ class EquiposFragment : Fragment() {
                                     equipo.esFavorito = favIds.contains(equipo.idTeam)
                                     equipos.add(equipo)
                                 }
-
                                 // Avisamos al adapter que los datos han cambiado
                                 adapter.notifyDataSetChanged()
+                                
+                                // Si no hay equipos mostramos un mensaje
+                                if (equipos.isEmpty()) {
+                                    binding.tvTitulo.text = "No hay equipos registrados"
+                                }
 
                             } else {
                                 Snackbar.make(binding.root, "Error cargando equipos", Snackbar.LENGTH_SHORT).show()
@@ -110,7 +114,7 @@ class EquiposFragment : Fragment() {
     private fun toggleFavorito(equipo: Equipo) {
 
         // Referencia al nodo del equipo en favoritos del usuario
-        val ref = FirebaseDatabase.getInstance()
+        val ref = FirebaseDatabase.getInstance("https://evaluable03pmdm-default-rtdb.europe-west1.firebasedatabase.app")
             .getReference("users/$uid/favorites/${equipo.idTeam}")
 
         if (equipo.esFavorito) {
