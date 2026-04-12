@@ -1,6 +1,6 @@
 package com.example.evaluable_3.model
 
-data class teams (
+data class Equipo (
     val idTeam: String? =null,
     val strTeam: String? =null,
     val strBadge: String? =null,

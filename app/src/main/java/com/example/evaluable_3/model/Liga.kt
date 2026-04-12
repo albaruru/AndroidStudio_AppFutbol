@@ -1,6 +1,6 @@
 package com.example.evaluable_3.model
 
-data class leagues (
+data class Liga (
     val idLeague: String? =null,
     val strLeague: String? =null,
 ){
